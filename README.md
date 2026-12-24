@@ -10,6 +10,14 @@
 
 A one-page A4 resume for solicitors and corporate lawyers in the United Kingdom, Ireland and Canada. A centred name and admissions line open the page, and a two-column list of selected matters shows role and value at a glance. Black and warm grey serif type with one thin teal rule, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for solicitors and corporate lawyers in the United Kingdom, Ireland and Canada.
+
+## Keywords
+
+Chancery resume template, Chancery resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
